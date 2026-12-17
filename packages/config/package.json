@@ -1,0 +1,10 @@
+{
+  "name": "@scrollblock/config",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./tailwind-preset": "./src/tailwindPreset.js"
+  }
+}
