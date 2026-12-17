@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "ScrollBlock AI",
+    "slug": "scrollblock-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "scrollblock",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.scrollblock.ai",
+      "infoPlist": {
+        "NSFamilyControlsUsageDescription": "ScrollBlock AI uses Apple Screen Time APIs to enforce your daily scrolling limits and focus schedules without inspecting screen or video contents."
+      },
+      "entitlements": {
+        "com.apple.developer.family-controls": true,
+        "com.apple.security.application-groups": [
+          "group.com.scrollblock.ai.shared"
+        ]
+      }
+    },
+    "android": {
+      "package": "com.scrollblock.ai",
+      "permissions": [
+        "android.permission.PACKAGE_USAGE_STATS",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+      ]
+    },
+    "plugins": [
+      "expo-secure-store",
+      "./native/android/withScrollBlockAndroid.js",
+      "./native/ios/withScrollBlockIOS.js"
+    ],
+    "extra": {
+      "apiBaseUrl": "http://10.0.2.2:4000/api/v1"
+    }
+  }
+}

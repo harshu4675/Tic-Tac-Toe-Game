@@ -1,0 +1,23 @@
+{
+  "name": "scrollblock-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ScrollBlock AI - Cross-Platform Digital Focus and Anti-Scrolling Application",
+  "workspaces": [
+    "packages/*",
+    "apps/backend",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev:backend": "npm --workspace=@scrollblock/backend run dev",
+    "dev:web": "npm --workspace=@scrollblock/web run dev",
+    "build:web": "npm --workspace=@scrollblock/web run build",
+    "test": "npm --workspace=@scrollblock/shared run test && npm --workspace=@scrollblock/backend run test",
+    "test:shared": "npm --workspace=@scrollblock/shared run test",
+    "test:backend": "npm --workspace=@scrollblock/backend run test",
+    "lint:emoji": "node scripts/check-no-emoji.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
